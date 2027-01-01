@@ -50,6 +50,7 @@ bundle_id: com.google.Maps
 - [references/android-filters-and-layers.md](references/android-filters-and-layers.md): read this on Android before you filter a search, report a filtered result or change map layers.
 - [references/filters-and-layers.md](references/filters-and-layers.md): on iPhone, the layers sheet, Explore chips, category filter chips and the full Filters sheet.
 - [references/directions-and-routes.md](references/directions-and-routes.md): the place sheet, directions controls, travel modes and the computed route screen.
+- [references/android-stops-along-route.md](references/android-stops-along-route.md): on Android, find fuel, food or another stop on the way, put stops in driving order and report the added time.
 - [references/android-directions.md](references/android-directions.md): directions on Android, with route links, saved route options, transit times and stops.
 
 ## Before reporting
