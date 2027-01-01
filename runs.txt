@@ -1,0 +1,11 @@
+before task1 PASS 14 commands 11.4s | 49 to 57 min
+before task2 FAIL 33 commands 24.7s | Utrecht Centraal > OK De Meern Utrecht⛽ > Starbucks > Rotterdam Centraal, 79 to 80 min
+before task3 FAIL 20 commands 18.3s | Utrecht Centraal > Rotterdam Centraal > Station Gouda
+after task1 PASS 14 commands 10.4s | 50 to 57 min
+after task2 PASS 33 commands 25.1s | Utrecht Centraal > Starbucks > OK De Meern Utrecht⛽ > Rotterdam Centraal, 79 to 66 min
+after task3 PASS 21 commands 17.0s | Utrecht Centraal > Station Gouda > Rotterdam Centraal
+round 2
+before task2 FAIL 34 commands 26.2s | Utrecht Centraal > OK De Meern Utrecht⛽ > Starbucks > Rotterdam Centraal, 80 to 80 min
+before task3 FAIL 21 commands 18.5s | Utrecht Centraal > Rotterdam Centraal > Station Gouda
+after task2 PASS 32 commands 35.8s | Utrecht Centraal > Starbucks > OK De Meern Utrecht⛽ > Rotterdam Centraal, 80 to 66 min
+after task3 PASS 22 commands 19.0s | Utrecht Centraal > Station Gouda > Rotterdam Centraal
